@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OpenAI//Baptism Calendar Event//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:james-lawrence-baptism-20270130@chatgpt
+DTSTAMP:20261202T000000Z
+DTSTART:20270130T010000Z
+DTEND:20270130T050000Z
+SUMMARY:James Lawrence's Baptism
+LOCATION:Sto. Domingo Church, Quezon Ave
+DESCRIPTION:Join us to celebrate James Lawrence's Baptism.\n\nChurch: Sto. Domingo Church, Quezon Ave\nReception: Kenny Rogers Roasters - Delta\, Timog Avenue\, Quezon Ave\, Diliman\, Quezon City\n\nEvent time: 9:00 AM–1:00 PM Philippine Time (Asia/Manila).
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Reminder: James Lawrence's Baptism is in one week.
+END:VALARM
+END:VEVENT
+END:VCALENDAR
